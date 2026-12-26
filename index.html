@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+
+<meta http-equiv="Content-Security-Policy"
+content="default-src 'self';
+style-src 'self' 'unsafe-inline';
+script-src 'self' 'unsafe-inline';
+img-src 'self' data:;
+base-uri 'none';
+object-src 'none';
+form-action 'none'">
+
+<title>CyberShield | Stay Safe Online</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    background:#07111f;
+    color:white;
+    font-family:Arial,sans-serif;
+}
+
+header{
+    padding:20px 6%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:15px;
+    border-bottom:1px solid #23354a;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    color:#22d3ee;
+}
+
+nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
+}
+
+a{
+    color:#e2e8f0;
+    text-decoration:none;
+}
+
+a:hover{
+    color:#22d3ee;
+}
+
+.hero{
+    text-align:center;
+    padding:90px 20px;
+    background:radial-gradient(circle,#164e63,#07111f 70%);
+}
+
+.hero h1{
+    font-size:clamp(34px,6vw,60px);
+    margin-bottom:15px;
+}
+
+.hero p{
+    color:#cbd5e1;
+    max-width:650px;
+    margin:20px auto 30px;
+    line-height:1.7;
+}
+
+button,.btn{
+    background:#22d3ee;
+    color:#06202a;
+    border:none;
+    padding:13px 22px;
+    border-radius:8px;
+    font-weight:bold;
+    cursor:pointer;
+    display:inline-block;
+}
+
+button:hover,.btn:hover{
+    background:#67e8f9;
+    color:#06202a;
+}
+
+section{
+    max-width:1150px;
+    margin:auto;
+    padding:55px 20px;
+}
+
+h2{
+    text-align:center;
+    color:#67e8f9;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#101f32;
+    border:1px solid #29445e;
+    padding:24px;
+    border-radius:15px;
+    line-height:1.6;
+}
+
+.card h3{
+    color:#67e8f9;
+}
+
+.report{
+    text-align:center;
+    border:1px solid #22d3ee;
+    border-radius:18px;
+    margin:20px auto;
+    background:#102b3b;
+}
+
+.report strong{
+    font-size:40px;
+    color:#67e8f9;
+}
+
+.quiz{
+    max-width:700px;
+    margin:auto;
+    background:#101f32;
+    border:1px solid #29445e;
+    padding:25px;
+    border-radius:15px;
+}
+
+fieldset{
+    border:1px solid #29445e;
+    border-radius:10px;
+    margin-bottom:18px;
+    padding:15px;
+}
+
+label{
+    display:block;
+    padding:8px;
+    cursor:pointer;
+}
+
+input{
+    accent-color:#22d3ee;
+}
+
+#result{
+    font-size:20px;
+    font-weight:bold;
+    color:#67e8f9;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    border-top:1px solid #29445e;
+    color:#cbd5e1;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🛡 CyberShield</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#safety">Safety</a>
+        <a href="#quiz">Quiz</a>
+        <a href="#report">Report</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Protect Your Digital World</h1>
+    <p>
+        Learn how to stay safe from online scams,
+        phishing and cyber threats.
+    </p>
+    <a class="btn" href="#safety">Explore Safety Tips</a>
+</div>
+
+<section id="safety">
+    <h2>Cyber Security Awareness</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🔐 Strong Passwords</h3>
+            <p>
+                Use long, unique passwords for every account.
+                Enable two-factor authentication.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🎣 Phishing Protection</h3>
+            <p>
+                Do not open suspicious links or attachments.
+                Verify the sender through official channels.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📱 OTP Safety</h3>
+            <p>
+                Never share your OTP, PIN or passwords
+                with anyone.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🛡 Device Security</h3>
+            <p>
+                Keep your operating system, browser and
+                applications updated.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌐 Safe Browsing</h3>
+            <p>
+                Use trusted websites. HTTPS helps protect
+                connections but does not prove a site is genuine.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💳 Online Fraud</h3>
+            <p>
+                Never share bank credentials or approve
+                unexpected payment requests.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="quiz">
+    <h2>Cyber Safety Quiz</h2>
+
+    <div class="quiz">
+
+        <fieldset>
+            <legend>1. Should you share your OTP?</legend>
+            <label><input type="radio" name="q1" value="0"> Yes</label>
+            <label><input type="radio" name="q1" value="1"> No</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>2. What should you do with a suspicious link?</legend>
+            <label><input type="radio" name="q2" value="0"> Open it</label>
+            <label><input type="radio" name="q2" value="1"> Avoid and verify it</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>3. Which password practice is safer?</legend>
+            <label><input type="radio" name="q3" value="1"> Unique long passwords</label>
+            <label><input type="radio" name="q3" value="0"> Same password everywhere</label>
+        </fieldset>
+
+        <button id="submitQuiz">Check Result</button>
+        <p id="result" aria-live="polite"></p>
+
+    </div>
+</section>
+
+<section id="report" class="report">
+    <h2>Report Cyber Crime</h2>
+
+    <p>Financial cyber fraud helpline in India</p>
+    <strong>1930</strong>
+
+    <p>Report incidents through the official portal:</p>
+
+    <a class="btn"
+       href="https://cybercrime.gov.in/"
+       target="_blank"
+       rel="noopener noreferrer">
+       National Cyber Crime Portal
+    </a>
+
+    <p>
+        This website is an educational project,
+        not an official government portal.
+    </p>
+</section>
+
+<footer>
+    © 2026 CyberShield | Cyber Safety Awareness Project
+</footer>
+
+<script>
+document.getElementById("submitQuiz").addEventListener("click", function(){
+
+    let score = 0;
+
+    for(let i=1;i<=3;i++){
+
+        const answer = document.querySelector(
+            'input[name="q'+i+'"]:checked'
+        );
+
+        if(!answer){
+            document.getElementById("result").textContent =
+                "Please answer all questions.";
+            return;
+        }
+
+        score += Number(answer.value);
+    }
+
+    const message = score === 3
+        ? "Excellent! You know the basics of cyber safety."
+        : "Keep learning and try again.";
+
+    document.getElementById("result").textContent =
+        "Your Score: " + score + "/3 — " + message;
+
+});
+</script>
+
+</body>
+</html>
