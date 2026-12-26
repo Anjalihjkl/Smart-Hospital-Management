@@ -1,179 +1,135 @@
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="referrer" content="no-referrer">
-
-<meta http-equiv="Content-Security-Policy"
-content="default-src 'self';
-style-src 'self' 'unsafe-inline';
-script-src 'self' 'unsafe-inline';
-img-src 'self' data:;
-base-uri 'none';
-object-src 'none';
-form-action 'none'">
-
-<title>CyberShield | Stay Safe Online</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MediCare Secure</title>
 
 <style>
 *{
-    box-sizing:border-box;
-    scroll-behavior:smooth;
+ box-sizing:border-box;
+ font-family:Arial,sans-serif;
 }
 
 body{
-    margin:0;
-    background:#07111f;
-    color:white;
-    font-family:Arial,sans-serif;
+ margin:0;
+ background:linear-gradient(135deg,#e0f2fe,#f8fafc);
+ color:#18324d;
 }
 
 header{
-    padding:20px 6%;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    flex-wrap:wrap;
-    gap:15px;
-    border-bottom:1px solid #23354a;
+ background:#075985;
+ color:white;
+ padding:20px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
 }
 
-.logo{
-    font-size:24px;
-    font-weight:bold;
-    color:#22d3ee;
-}
+header h2{margin:0;}
 
-nav{
-    display:flex;
-    flex-wrap:wrap;
-    gap:18px;
-}
-
-a{
-    color:#e2e8f0;
-    text-decoration:none;
-}
-
-a:hover{
-    color:#22d3ee;
+.container{
+ max-width:1100px;
+ margin:auto;
+ padding:20px;
 }
 
 .hero{
-    text-align:center;
-    padding:90px 20px;
-    background:radial-gradient(circle,#164e63,#07111f 70%);
+ text-align:center;
+ padding:45px 20px;
+ background:white;
+ border-radius:20px;
+ margin-bottom:20px;
+ box-shadow:0 8px 25px #0c4a6e15;
 }
 
 .hero h1{
-    font-size:clamp(34px,6vw,60px);
-    margin-bottom:15px;
+ color:#075985;
+ font-size:35px;
 }
 
-.hero p{
-    color:#cbd5e1;
-    max-width:650px;
-    margin:20px auto 30px;
-    line-height:1.7;
-}
-
-button,.btn{
-    background:#22d3ee;
-    color:#06202a;
-    border:none;
-    padding:13px 22px;
-    border-radius:8px;
-    font-weight:bold;
-    cursor:pointer;
-    display:inline-block;
-}
-
-button:hover,.btn:hover{
-    background:#67e8f9;
-    color:#06202a;
-}
-
-section{
-    max-width:1150px;
-    margin:auto;
-    padding:55px 20px;
-}
-
-h2{
-    text-align:center;
-    color:#67e8f9;
-    margin-bottom:30px;
-}
-
-.cards{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-    gap:20px;
+.grid{
+ display:grid;
+ grid-template-columns:repeat(
+  auto-fit,minmax(280px,1fr)
+ );
+ gap:20px;
 }
 
 .card{
-    background:#101f32;
-    border:1px solid #29445e;
-    padding:24px;
-    border-radius:15px;
-    line-height:1.6;
+ background:white;
+ padding:25px;
+ border-radius:18px;
+ margin-bottom:20px;
+ box-shadow:0 8px 25px #0c4a6e18;
 }
 
-.card h3{
-    color:#67e8f9;
+input,select,button{
+ width:100%;
+ padding:12px;
+ margin:8px 0;
+ border:1px solid #cbd5e1;
+ border-radius:8px;
 }
 
-.report{
-    text-align:center;
-    border:1px solid #22d3ee;
-    border-radius:18px;
-    margin:20px auto;
-    background:#102b3b;
+button{
+ background:#0284c7;
+ color:white;
+ border:none;
+ cursor:pointer;
+ font-weight:bold;
 }
 
-.report strong{
-    font-size:40px;
-    color:#67e8f9;
+button:hover{
+ background:#075985;
 }
 
-.quiz{
-    max-width:700px;
-    margin:auto;
-    background:#101f32;
-    border:1px solid #29445e;
-    padding:25px;
-    border-radius:15px;
+header button{
+ width:auto;
+ padding:10px 20px;
 }
 
-fieldset{
-    border:1px solid #29445e;
-    border-radius:10px;
-    margin-bottom:18px;
-    padding:15px;
+.hidden{
+ display:none!important;
 }
 
-label{
-    display:block;
-    padding:8px;
-    cursor:pointer;
+table{
+ width:100%;
+ border-collapse:collapse;
 }
 
-input{
-    accent-color:#22d3ee;
+th,td{
+ padding:12px;
+ text-align:left;
+ border-bottom:1px solid #ddd;
 }
 
-#result{
-    font-size:20px;
-    font-weight:bold;
-    color:#67e8f9;
+th{
+ background:#e0f2fe;
+}
+
+.scroll{
+ overflow-x:auto;
+}
+
+#message{
+ text-align:center;
+ padding:10px;
+ font-weight:bold;
+}
+
+.stats{
+ font-size:28px;
+ color:#0284c7;
+ font-weight:bold;
 }
 
 footer{
-    text-align:center;
-    padding:25px;
-    border-top:1px solid #29445e;
-    color:#cbd5e1;
+ text-align:center;
+ padding:20px;
+ color:#64748b;
 }
 </style>
 </head>
@@ -181,163 +137,395 @@ footer{
 <body>
 
 <header>
-    <div class="logo">🛡 CyberShield</div>
-
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#safety">Safety</a>
-        <a href="#quiz">Quiz</a>
-        <a href="#report">Report</a>
-    </nav>
+<h2>🏥 MediCare Secure</h2>
+<button id="logout" class="hidden">Logout</button>
 </header>
 
-<div class="hero" id="home">
-    <h1>Protect Your Digital World</h1>
-    <p>
-        Learn how to stay safe from online scams,
-        phishing and cyber threats.
-    </p>
-    <a class="btn" href="#safety">Explore Safety Tips</a>
+<div class="container">
+
+<section class="hero">
+<h1>Smart Hospital Management</h1>
+<p>Secure Digital Healthcare Prototype</p>
+<p>ऑनलाइन अस्पताल प्रबंधन और अपॉइंटमेंट बुकिंग</p>
+</section>
+
+<div id="message"></div>
+
+<section id="authSection" class="grid">
+
+<div class="card">
+<h2>Patient Registration</h2>
+
+<form id="registerForm">
+<input name="name" placeholder="Full Name" required>
+
+<input name="email" type="email"
+placeholder="Email Address" required>
+
+<input name="password" type="password"
+placeholder="Password (8+ characters)"
+minlength="8" required>
+
+<button type="submit">Register</button>
+</form>
 </div>
 
-<section id="safety">
-    <h2>Cyber Security Awareness</h2>
+<div class="card">
+<h2>Patient Login</h2>
 
-    <div class="cards">
+<form id="loginForm">
+<input name="email" type="email"
+placeholder="Email Address" required>
 
-        <div class="card">
-            <h3>🔐 Strong Passwords</h3>
-            <p>
-                Use long, unique passwords for every account.
-                Enable two-factor authentication.
-            </p>
-        </div>
+<input name="password" type="password"
+placeholder="Password" required>
 
-        <div class="card">
-            <h3>🎣 Phishing Protection</h3>
-            <p>
-                Do not open suspicious links or attachments.
-                Verify the sender through official channels.
-            </p>
-        </div>
+<button type="submit">Login</button>
+</form>
+</div>
 
-        <div class="card">
-            <h3>📱 OTP Safety</h3>
-            <p>
-                Never share your OTP, PIN or passwords
-                with anyone.
-            </p>
-        </div>
+<div class="card">
+<h2>Admin Demo</h2>
+<p>अस्पताल की सभी demo appointments manage करें।</p>
+<button id="adminLogin">Open Admin Demo</button>
+</div>
 
-        <div class="card">
-            <h3>🛡 Device Security</h3>
-            <p>
-                Keep your operating system, browser and
-                applications updated.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>🌐 Safe Browsing</h3>
-            <p>
-                Use trusted websites. HTTPS helps protect
-                connections but does not prove a site is genuine.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>💳 Online Fraud</h3>
-            <p>
-                Never share bank credentials or approve
-                unexpected payment requests.
-            </p>
-        </div>
-
-    </div>
 </section>
 
-<section id="quiz">
-    <h2>Cyber Safety Quiz</h2>
+<section id="dashboard" class="hidden">
 
-    <div class="quiz">
+<div class="grid">
 
-        <fieldset>
-            <legend>1. Should you share your OTP?</legend>
-            <label><input type="radio" name="q1" value="0"> Yes</label>
-            <label><input type="radio" name="q1" value="1"> No</label>
-        </fieldset>
+<div class="card">
+<p>Total Appointments</p>
+<div class="stats" id="total">0</div>
+</div>
 
-        <fieldset>
-            <legend>2. What should you do with a suspicious link?</legend>
-            <label><input type="radio" name="q2" value="0"> Open it</label>
-            <label><input type="radio" name="q2" value="1"> Avoid and verify it</label>
-        </fieldset>
+<div class="card">
+<p>Confirmed Appointments</p>
+<div class="stats" id="confirmed">0</div>
+</div>
 
-        <fieldset>
-            <legend>3. Which password practice is safer?</legend>
-            <label><input type="radio" name="q3" value="1"> Unique long passwords</label>
-            <label><input type="radio" name="q3" value="0"> Same password everywhere</label>
-        </fieldset>
+<div class="card">
+<p>Pending Appointments</p>
+<div class="stats" id="pending">0</div>
+</div>
 
-        <button id="submitQuiz">Check Result</button>
-        <p id="result" aria-live="polite"></p>
+</div>
 
-    </div>
+<div id="bookingSection" class="card">
+
+<h2>Book Appointment</h2>
+
+<form id="bookingForm">
+
+<label>Select Doctor</label>
+<select id="doctor" required>
+<option value="">Choose Doctor</option>
+<option>Dr. Sharma - General Physician</option>
+<option>Dr. Verma - Cardiologist</option>
+<option>Dr. Singh - Dentist</option>
+<option>Dr. Gupta - Orthopedic</option>
+</select>
+
+<label>Appointment Date</label>
+<input type="date" id="date" required>
+
+<label>Appointment Time</label>
+<select id="time" required>
+<option value="">Choose Time</option>
+<option>10:00 AM</option>
+<option>11:00 AM</option>
+<option>12:00 PM</option>
+<option>02:00 PM</option>
+<option>03:00 PM</option>
+<option>04:00 PM</option>
+</select>
+
+<button type="submit">Book Appointment</button>
+
+</form>
+</div>
+
+<div class="card scroll">
+
+<h2>Appointment Records</h2>
+
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Patient</th>
+<th>Doctor</th>
+<th>Date</th>
+<th>Time</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="records"></tbody>
+</table>
+
+</div>
+
 </section>
-
-<section id="report" class="report">
-    <h2>Report Cyber Crime</h2>
-
-    <p>Financial cyber fraud helpline in India</p>
-    <strong>1930</strong>
-
-    <p>Report incidents through the official portal:</p>
-
-    <a class="btn"
-       href="https://cybercrime.gov.in/"
-       target="_blank"
-       rel="noopener noreferrer">
-       National Cyber Crime Portal
-    </a>
-
-    <p>
-        This website is an educational project,
-        not an official government portal.
-    </p>
-</section>
+</div>
 
 <footer>
-    © 2026 CyberShield | Cyber Safety Awareness Project
+© 2026 MediCare Secure | Educational Project
 </footer>
 
 <script>
-document.getElementById("submitQuiz").addEventListener("click", function(){
+const users = JSON.parse(
+ localStorage.getItem("mc_users") || "[]"
+);
 
-    let score = 0;
+let appointments = JSON.parse(
+ localStorage.getItem("mc_appointments") || "[]"
+);
 
-    for(let i=1;i<=3;i++){
+let currentUser = null;
+let isAdmin = false;
 
-        const answer = document.querySelector(
-            'input[name="q'+i+'"]:checked'
-        );
+const $ = id => document.getElementById(id);
 
-        if(!answer){
-            document.getElementById("result").textContent =
-                "Please answer all questions.";
-            return;
-        }
+function message(text){
+ $("message").textContent = text;
+}
 
-        score += Number(answer.value);
-    }
+function saveData(){
+ localStorage.setItem(
+  "mc_appointments",
+  JSON.stringify(appointments)
+ );
+}
 
-    const message = score === 3
-        ? "Excellent! You know the basics of cyber safety."
-        : "Keep learning and try again.";
+function showDashboard(){
+ $("authSection").classList.add("hidden");
+ $("dashboard").classList.remove("hidden");
+ $("logout").classList.remove("hidden");
 
-    document.getElementById("result").textContent =
-        "Your Score: " + score + "/3 — " + message;
+ $("bookingSection").classList.toggle(
+  "hidden",isAdmin
+ );
 
+ message(
+  isAdmin
+  ? "Admin Demo Dashboard"
+  : "Welcome, " + currentUser.name
+ );
+
+ render();
+}
+
+// Patient Registration
+$("registerForm").addEventListener(
+ "submit",function(event){
+
+ event.preventDefault();
+
+ const data = new FormData(this);
+ const email = data.get("email").toLowerCase();
+
+ if(users.some(user=>user.email===email)){
+  message("Email already registered");
+  return;
+ }
+
+ users.push({
+  name:data.get("name"),
+  email:email,
+  password:data.get("password")
+ });
+
+ localStorage.setItem(
+  "mc_users",
+  JSON.stringify(users)
+ );
+
+ message("Registration successful");
+ this.reset();
 });
+
+// Patient Login
+$("loginForm").addEventListener(
+ "submit",function(event){
+
+ event.preventDefault();
+
+ const data = new FormData(this);
+
+ const user = users.find(item=>
+  item.email===data.get("email").toLowerCase()
+  && item.password===data.get("password")
+ );
+
+ if(!user){
+  message("Invalid email or password");
+  return;
+ }
+
+ currentUser=user;
+ isAdmin=false;
+
+ showDashboard();
+});
+
+// Admin Demo
+$("adminLogin").onclick=()=>{
+ isAdmin=true;
+ currentUser=null;
+ showDashboard();
+};
+
+// Appointment Booking
+$("bookingForm").addEventListener(
+ "submit",function(event){
+
+ event.preventDefault();
+
+ const doctor=$("doctor").value;
+ const date=$("date").value;
+ const time=$("time").value;
+
+ const today=new Date();
+ const localDate=[
+  today.getFullYear(),
+  String(today.getMonth()+1).padStart(2,"0"),
+  String(today.getDate()).padStart(2,"0")
+ ].join("-");
+
+ if(date<localDate){
+  message("Past date cannot be selected");
+  return;
+ }
+
+ const duplicate=appointments.some(item=>
+  item.doctor===doctor
+  && item.date===date
+  && item.time===time
+  && item.status!=="Cancelled"
+ );
+
+ if(duplicate){
+  message("This slot is already booked");
+  return;
+ }
+
+ appointments.push({
+  id:Date.now(),
+  email:currentUser.email,
+  patient:currentUser.name,
+  doctor:doctor,
+  date:date,
+  time:time,
+  status:"Pending"
+ });
+
+ saveData();
+ render();
+
+ message("Appointment booked successfully");
+ this.reset();
+});
+
+// Display Records
+function render(){
+
+ const visible=isAdmin
+ ? appointments
+ : appointments.filter(item=>
+    item.email===currentUser.email
+   );
+
+ $("total").textContent=visible.length;
+
+ $("confirmed").textContent=visible.filter(
+  item=>item.status==="Confirmed"
+ ).length;
+
+ $("pending").textContent=visible.filter(
+  item=>item.status==="Pending"
+ ).length;
+
+ const tbody=$("records");
+ tbody.replaceChildren();
+
+ visible.forEach(item=>{
+
+  const row=document.createElement("tr");
+
+  [
+   item.id,
+   item.patient,
+   item.doctor,
+   item.date,
+   item.time,
+   item.status
+  ].forEach(value=>{
+   const cell=document.createElement("td");
+   cell.textContent=value;
+   row.appendChild(cell);
+  });
+
+  const action=document.createElement("td");
+
+  if(isAdmin && item.status==="Pending"){
+
+   const confirm=document.createElement("button");
+   confirm.textContent="Confirm";
+
+   confirm.onclick=()=>{
+    item.status="Confirmed";
+    saveData();
+    render();
+   };
+
+   const cancel=document.createElement("button");
+   cancel.textContent="Cancel";
+
+   cancel.onclick=()=>{
+    item.status="Cancelled";
+    saveData();
+    render();
+   };
+
+   action.append(confirm,cancel);
+
+  }else if(!isAdmin && item.status==="Pending"){
+
+   const cancel=document.createElement("button");
+   cancel.textContent="Cancel";
+
+   cancel.onclick=()=>{
+    item.status="Cancelled";
+    saveData();
+    render();
+   };
+
+   action.appendChild(cancel);
+
+  }else{
+   action.textContent="—";
+  }
+
+  row.appendChild(action);
+  tbody.appendChild(row);
+ });
+}
+
+// Logout
+$("logout").onclick=()=>{
+ currentUser=null;
+ isAdmin=false;
+
+ $("dashboard").classList.add("hidden");
+ $("authSection").classList.remove("hidden");
+ $("logout").classList.add("hidden");
+
+ message("Logged out successfully");
+};
 </script>
 
 </body>
